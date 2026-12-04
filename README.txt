@@ -1,0 +1,2 @@
+STUDENT MANAGEMENT SYSTEM
+Run: Extract ZIP, open this folder in VS Code, open index.html, then choose Open with Live Server. Features: add, view, search, edit and delete student records. Data is stored only in this browser's LocalStorage; no backend or database is used. Clearing browser data may erase records.
